@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تطبيقات سعد</title>
+<style>
+  body { font-family: sans-serif; margin: 0; background: #f2f5f9; color: #1f2933; line-height: 1.7; }
+  header { background: #1976d2; color: #fff; text-align: center; padding: 28px 16px; }
+  header h1 { margin: 0; }
+  main { max-width: 680px; margin: auto; padding: 16px; }
+  section { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 2px 8px #0001; }
+  h2 { margin-top: 0; }
+  a.btn { display: inline-block; background: #1976d2; color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 8px; margin: 4px 0; }
+  .head { display: flex; align-items: center; gap: 14px; }
+  .head h2 { margin: 0; }
+  .icon { width: 72px; height: 72px; flex: none; }
+  .shot { display: block; max-width: 220px; width: 100%; margin: 12px auto; border-radius: 12px; border: 1px solid #ddd; }
+  nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+  nav a { background: #fff; border-radius: 12px; padding: 14px; text-align: center; text-decoration: none; color: inherit; box-shadow: 0 2px 8px #0001; }
+  html { scroll-behavior: smooth; }
+  footer { text-align: center; padding: 16px; color: #667; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>تطبيقات سعد</h1>
+  <p>تطبيقات بسيطة ومجانية تعمل بدون إنترنت</p>
+</header>
+<main>
+  <nav>
+    <a href="#resistor"><svg class="icon" style="display:block;margin:auto" viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="50" fill="#263238"/><path fill="#B0BEC5" d="M10 51h88v6H10z"/><path fill="#E0C097" d="M27 36h54v36H27z"/><path fill="#795548" d="M34 36h7v36h-7z"/><path fill="#000" d="M46 36h7v36h-7z"/><path fill="#E53935" d="M58 36h7v36h-7z"/><path fill="#FFC107" d="M71 36h5v36h-5z"/></svg>ألوان المقاومة</a>
+    <a href="#bt"><svg class="icon" style="display:block;margin:auto" viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="50" fill="#1976D2"/><path fill="#fff" d="M27 31h54v36H54L39 80V67H27z"/><path fill="#1976D2" d="M36 40h36v5H36zM36 52h24v5H36z"/></svg>إرسال النص</a>
+  </nav>
+  <section id="resistor">
+    <div class="head"><svg class="icon" viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="50" fill="#263238"/><path fill="#B0BEC5" d="M10 51h88v6H10z"/><path fill="#E0C097" d="M27 36h54v36H27z"/><path fill="#795548" d="M34 36h7v36h-7z"/><path fill="#000" d="M46 36h7v36h-7z"/><path fill="#E53935" d="M58 36h7v36h-7z"/><path fill="#FFC107" d="M71 36h5v36h-5z"/></svg><h2>ألوان المقاومة</h2></div>
+    <img class="shot" src="resistor.jpg" alt="صورة تطبيق ألوان المقاومة" onerror="this.remove()">
+    <p>اختر ألوان الحلقات (4 أو 5) لتعرف قيمة المقاومة ودقتها.</p>
+    <a class="btn" href="Resistor.apk" download>تحميل للأندرويد</a>
+  </section>
+  <section id="bt">
+    <div class="head"><svg class="icon" viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="50" fill="#1976D2"/><path fill="#fff" d="M27 31h54v36H54L39 80V67H27z"/><path fill="#1976D2" d="M36 40h36v5H36zM36 52h24v5H36z"/></svg><h2>إرسال النص بالبلوتوث</h2></div>
+    <img class="shot" src="btsender.jpg" alt="صورة تطبيق إرسال النص بالبلوتوث" onerror="this.remove()">
+    <p>اكتب في الهاتف وأرسل النص إلى حاسوب لينوكس.</p>
+    <a class="btn" href="BTSender.apk" download>تطبيق الهاتف</a>
+    <a class="btn" href="bt_receiver_gui.py" download>برنامج لينوكس</a>
+    <p>على الحاسوب: اقرن الهاتف، ثم شغّل <code dir="ltr">python3 bt_receiver_gui.py</code> من مجلد التنزيل، ثم اتصل من التطبيق.</p>
+  </section>
+  <section>
+    <h2>طريقة التثبيت</h2>
+    <p>افتح الملف بعد تحميله، واسمح بالتثبيت من هذا المصدر إن طلب الهاتف ذلك.</p>
+  </section>
+</main>
+<footer>صُنع في الجزائر</footer>
+</body>
+</html>
